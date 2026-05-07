@@ -1,0 +1,254 @@
+
+    
+.container{
+  height: 900px;
+   margin-left: 200px;
+    
+}
+.child-1{
+  height: 300px;
+  display: flex;
+  gap: 30px;
+  
+}
+.subchild-1{
+  height: 300px;
+  width: 300px;
+  background-image:url(https://tse1.mm.bing.net/th/id/OIP.p67wA9Lah9_WwI9hC3icCQHaGY?r=0&rs=1&pid=ImgDetMain&o=7&rm=3);
+background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+
+}
+.subchild-1 img{
+  width: 100%;
+  height: 300px;
+}
+.subchild-1 p{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 300px;
+  font-size: 2rem;
+  color: white;
+  opacity: 0;
+  transition: all 1s ease;
+}
+.subchild-1:hover>p{
+  background-color: blueviolet;
+  margin-top: 0px;
+  opacity: 1;
+}
+
+.subchild-2{
+  height: 300px;
+  width: 300px;
+  background-image:url(https://easy-peasy.ai/cdn-cgi/image/quality=80,format=auto,width=700/https://fdczvxmwwjwpwbeeqcth.supabase.co/storage/v1/object/public/images/7fdeb51c-3d13-4a3f-aa87-f14f6d626425/e5a15e0e-f14e-48e4-a93f-875f6d4dd837.png);
+background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+
+}
+.subchild-2 img{
+  width: 100%;
+  height: 300px;
+}
+.subchild-2 p{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 300px;
+  font-size: 2rem;
+  color: white;
+  opacity: 0;
+  transition: all 1s ease;
+}
+.subchild-2:hover>p{
+  background-color: deeppink;
+  margin-top: 0px;
+  opacity: 1;
+}
+
+.subchild-3{
+  height: 300px;
+  width: 300px;
+  background-image:url(https://tse3.mm.bing.net/th/id/OIP.1Dmrz4RXipp9m21eVzxXNgHaH5?r=0&pid=ImgDet&w=187&h=199&c=7&dpr=1.3&o=7&rm=3);
+background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+
+}
+.subchild-3 img{
+  width: 100%;
+  height: 300px;
+}
+.subchild-3 p{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 300px;
+  font-size: 2rem;
+  color: white;
+  opacity: 0;
+  transition: all 1s ease;
+}
+.subchild-3:hover>p{
+  background-color: green;
+  margin-top: 0px;
+  opacity: 1;
+}
+.subchild-4{
+  height: 300px;
+  width: 300px;
+  background-image:url(https://tse4.mm.bing.net/th/id/OIP.-088cVJy3qzNiwzmYmlMsQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3);
+background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+
+}
+.subchild-4 img{
+  width: 100%;
+  height: 300px;
+}
+.subchild-4 p{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 300px;
+  font-size: 2rem;
+  color: white;
+  opacity: 0;
+  transition: all 1s ease;
+}
+.subchild-4:hover>p{
+  background-color: green;
+  margin-top: 0px;
+  opacity: 1;
+}
+.child-2{
+  height: 300px;
+  display: flex;
+  gap: 30px;
+  
+}
+
+.subchild-5{
+  height: 300px;
+  width: 300px;
+  background-image:url(https://tse1.explicit.bing.net/th/id/OIP.CfCAE_J9PYxp5bBEnRb9BwHaLH?r=0&rs=1&pid=ImgDetMain&o=7&rm=3);
+background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+
+}
+.subchild-5 img{
+  width: 100%;
+  height: 300px;
+}
+.subchild-5 p{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 300px;
+  font-size: 2rem;
+  color: white;
+  opacity: 0;
+  transition: all 1s ease;
+}
+.subchild-5:hover>p{
+  background-color: orangered;
+  margin-top: 0px;
+  opacity: 1;
+}
+
+.subchild-6{
+  height: 300px;
+  width: 300px;
+  background-image:url(https://tse3.mm.bing.net/th/id/OIP.Ct8gRWSHnCcLr7ozTKmePAHaIp?r=0&rs=1&pid=ImgDetMain&o=7&rm=3);
+background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+
+}
+.subchild-6 img{
+  width: 100%;
+  height: 300px;
+}
+.subchild-6 p{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 300px;
+  font-size: 2rem;
+  color: white;
+  opacity: 0;
+  transition: all 1s ease;
+}
+.subchild-6:hover>p{
+  background-color: darkred;
+  margin-top: 0px;
+  opacity: 1;
+}
+.subchild-7{
+  height: 300px;
+  width: 300px;
+  background-image:url(https://tse4.mm.bing.net/th/id/OIP.dzF9gUHpAosuXzbCop6IowHaE7?r=0&rs=1&pid=ImgDetMain&o=7&rm=3);
+background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+
+}
+.subchild-7 img{
+  width: 100%;
+  height: 300px;
+}
+.subchild-7 p{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 300px;
+  font-size: 2rem;
+  color: white;
+  opacity: 0;
+  transition: all 1s ease;
+}
+.subchild-7:hover>p{
+  background-color: deepskyblue;
+  margin-top: 0px;
+  opacity: 1;
+}
+.subchild-8{
+  height: 300px;
+  width: 300px;
+  background-image:url(https://tse3.mm.bing.net/th/id/OIP.k8g9t0cGGeKm7rchfuLgmQHaEK?r=0&pid=ImgDet&w=187&h=105&c=7&dpr=1.3&o=7&rm=3);
+background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+
+}
+.subchild-8 img{
+  width: 100%;
+  height: 300px;
+}
+.subchild-8 p{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 300px;
+  font-size: 2rem;
+  color: white;
+  opacity: 0;
+  transition: all 1s ease;
+}
+.subchild-8:hover>p{
+  background-color: darksalmon;
+  margin-top: 0px;
+  opacity: 1;
+}
+
+
+
+
+
+    
+
